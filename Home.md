@@ -13,14 +13,10 @@ Então, é isso, neste projeto eu me proponho a pegar livros de Matemática (num
 
 # Planejamento futuro e estado atual
 Inicialmente eu me concentrarei no que as pessoas chamam de Cálculo I com as referências abaixo:
-1. Começar pela coleção Um Curso de Cálculo Vol I do Guidorizzi
-2. Passar para Cálculo I do Apostol
-3. Decidir se faço o Introdução ao Cálculo e Análise I do Richard Courant & Fritz John (coitado sempre esquecido) ou Calculus do Spivak
+1. Começar pelo livro _**Um Curso de Cálculo Vol I do Guidorizzi**_
+2. Passar para _**Cálculo I do Apostol**_
+3. Decidir se faço o _**Introdução ao Cálculo e Análise I do Richard Courant & Fritz John**_ (coitado sempre esquecido) ou _**Calculus do Spivak**_
 
 Reforço que eu não farei isso de maneira ordenada e linear, por exemplo, já digitalizei todos os exercícios do capítulo 3 ao 9 do Guidorizzi Vol I  e já iniciei as resoluções dos exercícios do capítulo 7 Derivadas.
 
 Não só isso corre o risco de ser desordenado, mas também o assunto que estou trabalhando. Sei que a maioria das dificuldades que as pessoas possuem ao encararem um curso de Cálculo pela primeira vez está muitas vezes ligada à falta de ferramentas básicas (reforço aqui que básico/fundamental não implica fácil) daquela pessoa. Por isso, também penso em iniciar em conjunto a resolução de exercícios de referências do Ensino Médio.
-
-
-
-
