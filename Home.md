@@ -20,3 +20,6 @@ Inicialmente eu me concentrarei no que as pessoas chamam de Cálculo I com as re
 Reforço que eu não farei isso de maneira ordenada e linear, por exemplo, já digitalizei todos os exercícios do capítulo 3 ao 9 do Guidorizzi Vol I  e já iniciei as resoluções dos exercícios do capítulo 7 Derivadas.
 
 Não só isso corre o risco de ser desordenado, mas também o assunto que estou trabalhando. Sei que a maioria das dificuldades que as pessoas possuem ao encararem um curso de Cálculo pela primeira vez está muitas vezes ligada à falta de ferramentas básicas (reforço aqui que básico/fundamental não implica fácil) daquela pessoa. Por isso, também penso em iniciar em conjunto a resolução de exercícios de referências do Ensino Médio.
+
+# O que esse projeto não é
+Definitivamente não proponho que isso seja uma referência ou substituição ao material original. Se você só quer resolver os exercícios, tudo bem, mas eu não indicaria esse caminho, tanto pelo seu próprio desenvolvimento cultural e intelectual, quanto pelo entendimento mais aprofundado que os materiais possuem e você estará perdendo.
