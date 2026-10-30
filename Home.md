@@ -1,0 +1,26 @@
+# O que estou fazendo?
+Nos meus anos todos de estudos - sem nenhum sucesso - eu raramente encontrei um local que possuísse material com exercícios de Matemática do Ensino Superior e suas soluções de maneira completa. Muitos livros possuem apenas o gabarito e, às vezes, nem isso.
+
+Esse cenário piora quando queremos as soluções detalhadas de livros comumente usados nos melhores cursos nacionais. Vou citar aqui: a coleção de cálculo do Guidorizzi; os Cálculo I e II do Apostol; os três do Courant (há quem diga que é mais análise do que Cálculo); o famoso do Spivak; alguns mais emocionados citariam até James Stewart. 
+
+Eu tenho uma biblioteca muito boa de livros físicos de matemática, tenho todos acima, exceto James Stewart. E no meu dia a dia eu fico lendo, pensando, resolvendo exercícios etc. Nisso, eu pensei que seria interessante criar um local que guardasse os exercícios e todas as soluções que eu faço dos livros acima.
+
+Num primeiro momento eu nem pensei em ajudar estudantes, eu queria apenas desovar a quantidade imensa de papel de rascunho que possuo em casa. Muitas vezes eu não lembro como eu fiz para resolver um problema chato, tento procurar na pilha e não acho, jogo tudo fora e recomeço. Então pensei que seria interessante guardar isso com mais carinho e de maneira mais perene.
+
+Então, é isso, neste projeto eu me proponho a pegar livros de Matemática (num primeiro momento apenas de Graduação, pretendo colocar outras coisas depois, discuto isso mais abaixo) e criar um PDF que:
+* possua todos os exercícios e enunciados completos que estão naquele livro
+* possua a resolução de todos os exercícios de maneira completa
+
+# Planejamento futuro e estado atual
+Inicialmente eu me concentrarei no que as pessoas chamam de Cálculo I com as referências abaixo:
+1. Começar pela coleção Um Curso de Cálculo Vol I do Guidorizzi
+2. Passar para Cálculo I do Apostol
+3. Decidir se faço o Introdução ao Cálculo e Análise I do Richard Courant & Fritz John (coitado sempre esquecido) ou Calculus do Spivak
+
+Reforço que eu não farei isso de maneira ordenada e linear, por exemplo, já digitalizei todos os exercícios do capítulo 3 ao 9 do Guidorizzi Vol I  e já iniciei as resoluções dos exercícios do capítulo 7 Derivadas.
+
+Não só isso corre o risco de ser desordenado, mas também o assunto que estou trabalhando. Sei que a maioria das dificuldades que as pessoas possuem ao encararem um curso de Cálculo pela primeira vez está muitas vezes ligada à falta de ferramentas básicas (reforço aqui que básico/fundamental não implica fácil) daquela pessoa. Por isso, também penso em iniciar em conjunto a resolução de exercícios de referências do Ensino Médio.
+
+
+
+
