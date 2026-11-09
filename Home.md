@@ -34,4 +34,4 @@ Essa não linearidade também deve se estender aos tópicos abordados. Boa parte
 
 # O que esse projeto não é
 
-Este material não pretende ser um substituto dos livros originais. Se o seu objetivo for apenas consultar uma resolução pontual, tudo bem; contudo, não recomendo restringir o estudo a isso. O leitor abriria mão da profundidade teórica dos autores originais, além de perder parte essencial do próprio desenvolvimento intelectual e da maturidade matemática. Mas enfim, não sou seu pai. Siga como preferir.
+Este material não pretende ser um substituto dos livros originais. Se o seu objetivo for apenas consultar uma resolução pontual, tudo bem; contudo, não recomendo restringir o estudo a isso. O leitor abriria mão da profundidade teórica dos autores originais, além de perder parte essencial do próprio desenvolvimento intelectual e da maturidade matemática. _**Mas enfim, não sou seu pai. Siga como preferir.**_
