@@ -1,5 +1,6 @@
 # O que estou fazendo?
-Ao longo de todos os meus anos de estudo — sem nenhum sucesso —, raramente encontrei um local que reunisse exercícios de Matemática do Ensino Superior acompanhados de suas soluções completas. Muitos livros trazem apenas o gabarito final e, às vezes, nem isso.
+
+Ao longo de todos os meus anos de estudo — sem nenhum sucesso —, raramente encontrei um local que reunisse exercícios de Matemática do Ensino Superior acompanhados de suas soluções completas. A maioria dos livros traz apenas o gabarito final e, às vezes, nem isso.
 
 Esse cenário piora quando buscamos resoluções detalhadas de obras consagradas nos cursos mais exigentes do país, como:
 - A coleção de Cálculo do Guidorizzi;
@@ -10,7 +11,7 @@ Esse cenário piora quando buscamos resoluções detalhadas de obras consagradas
 
 Eu tenho uma biblioteca pessoal muito boa, possuo todos os citados acima, com exceção do Stewart. No meu dia a dia, fico lendo, pensando, rabiscando e resolvendo exercícios/problemas. Diante disso, achei que seria interessante reunir em um único lugar os enunciados e todas as minhas resoluções dessas obras.
 
-De início, a intenção nem era ajudar outros estudantes, eu queria apenas desovar a quantidade imensa de papel de rascunho espalhada pela casa. Muitas vezes eu não me lembro de quais passos eu segui para resolver um problema aperreante, perco tempo vasculhando a pilha sem achar nada, desisto, jogo fora e recomeço do zero. Daí a ideia de arquivar esse trabalho com mais seriedade, apreço e perenidade.
+De início, a intenção nem era ajudar outros estudantes, eu queria apenas desovar a quantidade imensa de papel de rascunho espalhada pela casa. Muitas vezes, não me lembro dos passos que segui para resolver um problema aperreante. Perco tempo vasculhando a pilha de papel sem achar nada, desisto, jogo tudo fora e recomeço do zero. Daí surgiu a ideia de arquivar esse trabalho com mais seriedade, apreço e perenidade.
 
 Resumindo: neste projeto, proponho-me a pegar livros de Matemática (a princípio de Graduação, expandindo o escopo mais adiante) e gerar um PDF que:
 - Reúna todos os enunciados completos da obra de referência;
