@@ -17,8 +17,6 @@ Resumindo: neste projeto, proponho-me a pegar livros de Matemática (a princípi
 - Reúna todos os enunciados completos da obra de referência;
 - Apresente a resolução detalhada de cada exercício.
 
-***
-
 # Planejamento futuro e estado atual
 
 Inicialmente, vou focar no conteúdo tradicional de Cálculo I com base nas seguintes referências:
@@ -29,8 +27,6 @@ Inicialmente, vou focar no conteúdo tradicional de Cálculo I com base nas segu
 Vale ressaltar que a produção não será necessariamente linear. Por exemplo: já transcrevi os exercícios dos capítulos 3 a 9 do volume 1 do Guidorizzi e iniciei a resolução do capítulo 7 (Derivadas).
 
 Essa não linearidade também deve se estender aos tópicos abordados. Boa parte das dificuldades enfrentadas por quem cursa Cálculo pela primeira vez decorre de lacunas no ferramental básico, lembrando sempre que básico/fundamental não implica ser fácil. Por conta disso, aspiro produzir paralelamente resoluções de obras de referência do Ensino Médio.
-
-***
 
 # O que esse projeto não é
 
