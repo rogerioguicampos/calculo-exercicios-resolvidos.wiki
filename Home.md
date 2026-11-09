@@ -12,9 +12,9 @@ Eu tenho uma biblioteca pessoal muito boa, possuo todos os citados acima, com ex
 
 De início, a intenção nem era ajudar outros estudantes, eu queria apenas desovar a quantidade imensa de papel de rascunho espalhada pela casa. Muitas vezes eu não me lembro de quais passos eu segui para resolver um problema aperreante, perco tempo vasculhando a pilha sem achar nada, desisto, jogo fora e recomeço do zero. Daí a ideia de arquivar esse trabalho com mais seriedade, apreço e perenidade.
 
-Então, é isso, neste projeto eu me proponho a pegar livros de Matemática (num primeiro momento apenas de Graduação, pretendo colocar outras coisas depois, discuto isso mais abaixo) e criar um PDF que:
-* possua todos os exercícios e enunciados completos que estão naquele livro
-* possua a resolução de todos os exercícios de maneira completa
+Resumindo: neste projeto, proponho-me a pegar livros de Matemática (a princípio de Graduação, expandindo o escopo mais adiante) e gerar um PDF que:
+- Reúna todos os enunciados completos da obra de referência;
+- Apresente a resolução detalhada de cada exercício.
 
 # Planejamento futuro e estado atual
 Inicialmente eu me concentrarei no que as pessoas chamam de Cálculo I com as referências abaixo:
