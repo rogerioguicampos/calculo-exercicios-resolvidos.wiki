@@ -10,7 +10,7 @@ Esse cenário piora quando buscamos resoluções detalhadas de obras consagradas
 
 Eu tenho uma biblioteca pessoal muito boa, possuo todos os citados acima, com exceção do Stewart. No meu dia a dia, fico lendo, pensando, rabiscando e resolvendo exercícios/problemas. Diante disso, achei que seria interessante reunir em um único lugar os enunciados e todas as minhas resoluções dessas obras.
 
-Num primeiro momento eu nem pensei em ajudar estudantes, eu queria apenas desovar a quantidade imensa de papel de rascunho que possuo em casa. Muitas vezes eu não lembro como eu fiz para resolver um problema chato, tento procurar na pilha e não acho, jogo tudo fora e recomeço. Então pensei que seria interessante guardar isso com mais carinho e de maneira mais perene.
+De início, a intenção nem era ajudar outros estudantes, eu queria apenas desovar a quantidade imensa de papel de rascunho espalhada pela casa. Muitas vezes eu não me lembro de quais passos eu segui para resolver um problema aperreante, perco tempo vasculhando a pilha sem achar nada, desisto, jogo fora e recomeço do zero. Daí a ideia de arquivar esse trabalho com mais seriedade, apreço e perenidade.
 
 Então, é isso, neste projeto eu me proponho a pegar livros de Matemática (num primeiro momento apenas de Graduação, pretendo colocar outras coisas depois, discuto isso mais abaixo) e criar um PDF que:
 * possua todos os exercícios e enunciados completos que estão naquele livro
