@@ -27,7 +27,10 @@ Inicialmente, vou focar no conteúdo tradicional de Cálculo I com base nas segu
 
 Vale ressaltar que a produção não será necessariamente linear. Por exemplo: já transcrevi os exercícios dos capítulos 3 a 9 do volume 1 do Guidorizzi e iniciei a resolução do capítulo 7 (Derivadas).
 
-Essa não linearidade também deve se estender aos tópicos abordados. Boa parte das dificuldades enfrentadas por quem cursa Cálculo pela primeira vez decorre de lacunas no ferramental básico, lembrando sempre que básico/fundamental não implica ser fácil. Por conta disso, pretendo produzir paralelamente resoluções de obras de referência do Ensino Médio.
+Essa não linearidade também deve se estender aos tópicos abordados. Boa parte das dificuldades enfrentadas por quem cursa Cálculo pela primeira vez decorre de lacunas no ferramental básico, lembrando sempre que básico/fundamental não implica ser fácil. Por conta disso, aspiro produzir paralelamente resoluções de obras de referência do Ensino Médio.
+
+***
 
 # O que esse projeto não é
-Definitivamente não proponho que isso seja uma referência ou substituição ao material original. Se você só quer resolver os exercícios, tudo bem, mas eu não indicaria esse caminho, tanto pelo seu próprio desenvolvimento cultural e intelectual, quanto pelo entendimento mais aprofundado que os materiais possuem e você estará perdendo.
+
+Este material não pretende ser um substituto dos livros originais. Se o seu objetivo for apenas consultar uma resolução pontual, tudo bem; contudo, não recomendo restringir o estudo a isso. O leitor abriria mão da profundidade teórica dos autores originais, além de perder parte essencial do próprio desenvolvimento intelectual e da maturidade matemática.
