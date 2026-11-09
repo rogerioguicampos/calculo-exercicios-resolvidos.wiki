@@ -16,9 +16,7 @@ Resumindo: neste projeto, proponho-me a pegar livros de Matemática (a princípi
 - Reúna todos os enunciados completos da obra de referência;
 - Apresente a resolução detalhada de cada exercício.
 
-
 ***
-
 
 # Planejamento futuro e estado atual
 Inicialmente eu me concentrarei no que as pessoas chamam de Cálculo I com as referências abaixo:
