@@ -8,7 +8,7 @@ Esse cenário piora quando buscamos resoluções detalhadas de obras consagradas
 - O clássico Calculus do Spivak;
 - E, para alguns mais emocionados por aí, até o James Stewart.
 
-Eu tenho uma biblioteca muito boa de livros físicos de matemática, tenho todos acima, exceto James Stewart. E no meu dia a dia eu fico lendo, pensando, resolvendo exercícios etc. Nisso, eu pensei que seria interessante criar um local que guardasse os exercícios e todas as soluções que eu faço dos livros acima.
+Eu tenho uma biblioteca pessoal muito boa, possuo todos os citados acima, com exceção do Stewart. No meu dia a dia, fico lendo, pensando, rabiscando e resolvendo exercícios/problemas. Diante disso, achei que seria interessante reunir em um único lugar os enunciados e todas as minhas resoluções dessas obras.
 
 Num primeiro momento eu nem pensei em ajudar estudantes, eu queria apenas desovar a quantidade imensa de papel de rascunho que possuo em casa. Muitas vezes eu não lembro como eu fiz para resolver um problema chato, tento procurar na pilha e não acho, jogo tudo fora e recomeço. Então pensei que seria interessante guardar isso com mais carinho e de maneira mais perene.
 
