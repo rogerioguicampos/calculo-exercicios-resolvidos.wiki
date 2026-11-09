@@ -1,8 +1,10 @@
 # Como estou organizando
-* Cada material criado possuirá todos os exercícios do original, organizados da mesma maneira e com a mesma nomenclatura. Isso facilita ir de um material para o outro.
-* Em cada "bloco" de resoluções temos as ferramentas que podemos usar e uma estratégia geral do que faremos para resolver. Isso facilita o estudante a entender o conhecimento prévio que ele precisa ter e ao mesmo tempo desencoraja o uso de ferramentas mais avançadas e que não deveriam ser usadas naquele contexto (não sou teu pai, faça como quiser).
-* Inseri liks que levam do enunciado para a resolução e de volta em cada bloco de exercício. A parte de resoluções não possui o enunciado completo.
-* Algumas resoluções terão discussões e ganchos para pesquisas próprias.
+
+- **Fidelidade à estrutura original:** Cada material criado contém todos os exercícios da obra de referência, organizados sob a mesma numeração, nomenclatura e ordenação. Isso torna a consulta paralela entre o livro e as resoluções imediata e sem atrito.
+
+- **Contexto teórico e escopo de ferramentas:** Cada bloco de resoluções abre com um resumo das ferramentas permitidas e uma estratégia geral de resolução. Isso cumpre dois papéis: explicita o pré-requisito técnico necessário e desencoraja o uso de ferramentas formalizadas posteriormente e que simplificariam a solução antes da hora (ainda que você tenha liberdade total para resolver como preferir).
+
+- **Navegação bidirecional:** Há hiperlinks internos ligando diretamente o enunciado à sua respectiva resolução, e vice-versa. Por conta dessa ligação direta, a seção de resoluções foca apenas no desenvolvimento do problema, sem duplicar o texto integral do enunciado.
 
 # Como estudar
 
