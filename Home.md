@@ -1,7 +1,12 @@
 # O que estou fazendo?
 Ao longo de todos os meus anos de estudo — sem nenhum sucesso —, raramente encontrei um local que reunisse exercícios de Matemática do Ensino Superior acompanhados de suas soluções completas. Muitos livros trazem apenas o gabarito final e, às vezes, nem isso.
 
-Esse cenário piora quando queremos as soluções detalhadas de livros comumente usados nos melhores cursos nacionais. Vou citar aqui: a coleção de cálculo do Guidorizzi; os Cálculo I e II do Apostol; os três do Courant (há quem diga que é mais análise do que Cálculo); o famoso do Spivak; alguns mais emocionados citariam até James Stewart. 
+Esse cenário piora quando buscamos resoluções detalhadas de obras consagradas nos cursos mais exigentes do país, como:
+- A coleção de Cálculo do Guidorizzi;
+- Os volumes I e II do Apostol;
+- Os três do Courant (há quem diga que já é mais Análise do que propriamente Cálculo);
+- O clássico Calculus do Spivak;
+- E, para alguns mais emocionados por aí, até o James Stewart.
 
 Eu tenho uma biblioteca muito boa de livros físicos de matemática, tenho todos acima, exceto James Stewart. E no meu dia a dia eu fico lendo, pensando, resolvendo exercícios etc. Nisso, eu pensei que seria interessante criar um local que guardasse os exercícios e todas as soluções que eu faço dos livros acima.
 
