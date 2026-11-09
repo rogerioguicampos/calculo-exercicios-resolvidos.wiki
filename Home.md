@@ -1,5 +1,5 @@
 # O que estou fazendo?
-Nos meus anos todos de estudos - sem nenhum sucesso - eu raramente encontrei um local que possuísse material com exercícios de Matemática do Ensino Superior e suas soluções de maneira completa. Muitos livros possuem apenas o gabarito e, às vezes, nem isso.
+Ao longo de todos os meus anos de estudo — sem nenhum sucesso —, raramente encontrei um local que reunisse exercícios de Matemática do Ensino Superior acompanhados de suas soluções completas. Muitos livros trazem apenas o gabarito final e, às vezes, nem isso.
 
 Esse cenário piora quando queremos as soluções detalhadas de livros comumente usados nos melhores cursos nacionais. Vou citar aqui: a coleção de cálculo do Guidorizzi; os Cálculo I e II do Apostol; os três do Courant (há quem diga que é mais análise do que Cálculo); o famoso do Spivak; alguns mais emocionados citariam até James Stewart. 
 
